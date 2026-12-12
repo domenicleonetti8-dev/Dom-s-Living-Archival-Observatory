@@ -3,7 +3,7 @@
   "cadence": "weekly",
   "caveat": "This connects a current global hydrology observation product. D.O.M. does not convert the spatial percentile fields into one global water-health score until a documented area-weighted aggregation and uncertainty/coverage qualification are implemented.",
   "coverage": "global land",
-  "fetchedAt": "2026-12-11T10:51:34Z",
+  "fetchedAt": "2026-12-12T03:50:47Z",
   "healthIndex": null,
   "latestProductDate": "2026-12-07",
   "observations": [
@@ -18,5 +18,5 @@
   "source": "NASA GSFC GRACE-FO Groundwater and Soil Moisture Drought Indicators",
   "sourceUrl": "https://nasagrace.unl.edu/",
   "status": "source-connected",
-  "verifiedAsOf": "2026-12-11"
+  "verifiedAsOf": "2026-12-12"
 }
