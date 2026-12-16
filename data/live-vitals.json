@@ -1,12 +1,12 @@
 {
   "coralBleaching": {
     "current": true,
-    "fetchedAt": "2026-12-15T08:29:25Z",
-    "globalReefPixelsExposedPct": 0.45254,
-    "historyEndDate": "2026-12-13",
-    "historySampleCount": 14876,
+    "fetchedAt": "2026-12-16T03:53:31Z",
+    "globalReefPixelsExposedPct": 0.45576,
+    "historyEndDate": "2026-12-14",
+    "historySampleCount": 14877,
     "historyStartDate": "1986-03-24",
-    "observationDate": "2026-12-13",
+    "observationDate": "2026-12-14",
     "productReleased": "2026-04-30",
     "productUrl": "https://coralreefwatch.noaa.gov/product/5km/index_5km_bse-365d.php",
     "productVersion": "3.1",
@@ -19,19 +19,19 @@
     "windowDays": 365
   },
   "cryosphere": {
-    "fetchedAt": "2026-12-15T08:28:57Z",
+    "fetchedAt": "2026-12-16T03:53:28Z",
     "note": "Sea-ice extent is distinct from land-ice mass loss. Daily anomaly is relative to the same calendar day in 1981-2010; no trend is inferred from a single daily value.",
     "seaIce": {
       "antarctic": {
-        "anomalyMillionKm2": -1.5123333333333342,
-        "anomalyPercent": -13.538837993494681,
-        "climatologyMeanMillionKm2": 11.170333333333334,
+        "anomalyMillionKm2": -1.5304399999999987,
+        "anomalyPercent": -13.990112839414074,
+        "climatologyMeanMillionKm2": 10.93944,
         "climatologyPeriod": "1981-2010",
-        "climatologySampleCount": 27,
-        "climatologySampleSDMillionKm2": 0.6877842349502885,
-        "day": 13,
-        "extentMillionKm2": 9.658,
-        "fetchedAt": "2026-12-15T08:28:57Z",
+        "climatologySampleCount": 25,
+        "climatologySampleSDMillionKm2": 0.7978629832245633,
+        "day": 14,
+        "extentMillionKm2": 9.409,
+        "fetchedAt": "2026-12-16T03:53:28Z",
         "hemisphere": "south",
         "missingMillionKm2": 0.0,
         "month": 12,
@@ -41,18 +41,18 @@
         "status": "live",
         "unit": "million km^2 extent",
         "year": 2026,
-        "zScoreVsCalendarDayClimatology": -2.1988484999843623
+        "zScoreVsCalendarDayClimatology": -1.91817396241987
       },
       "arctic": {
-        "anomalyMillionKm2": -1.6829629629629625,
-        "anomalyPercent": -13.295685631940074,
-        "climatologyMeanMillionKm2": 12.657962962962962,
+        "anomalyMillionKm2": -1.6901599999999988,
+        "anomalyPercent": -13.311323162029925,
+        "climatologyMeanMillionKm2": 12.697159999999998,
         "climatologyPeriod": "1981-2010",
-        "climatologySampleCount": 27,
-        "climatologySampleSDMillionKm2": 0.5147267745334921,
-        "day": 13,
-        "extentMillionKm2": 10.975,
-        "fetchedAt": "2026-12-15T08:28:57Z",
+        "climatologySampleCount": 25,
+        "climatologySampleSDMillionKm2": 0.5082331879495212,
+        "day": 14,
+        "extentMillionKm2": 11.007,
+        "fetchedAt": "2026-12-16T03:53:28Z",
         "hemisphere": "north",
         "missingMillionKm2": 0.0,
         "month": 12,
@@ -62,14 +62,14 @@
         "status": "live",
         "unit": "million km^2 extent",
         "year": 2026,
-        "zScoreVsCalendarDayClimatology": -3.2696238980151513
+        "zScoreVsCalendarDayClimatology": -3.3255600776859717
       }
     },
     "source": "NOAA/NSIDC Sea Ice Index v4",
     "status": "live"
   },
   "currentSourcePolicy": "Use the freshest authoritative source available as of 2026; retain older periods only when they are the latest authoritative assessment or required historical baseline.",
-  "generatedAt": "2026-12-15T08:28:57Z",
+  "generatedAt": "2026-12-16T03:53:28Z",
   "latestAssessments": {
     "coralCover": {
       "latestAvailableAsOf2026": true,
@@ -89,21 +89,21 @@
   },
   "policy": "No synthetic numeric fallback. Derived statistics identify their baseline, method, sample size, and statistical caveats.",
   "population": {
-    "date": "20261215",
+    "date": "20261216",
     "estimate": true,
-    "fetchedAt": "2026-12-15T08:28:57Z",
+    "fetchedAt": "2026-12-16T03:53:28Z",
     "ratePerSecond": 2.1879166349568746,
     "source": "U.S. Census Bureau Population Clock",
-    "sourceUpdatedAt": "2026-12-15T08:28:57Z",
+    "sourceUpdatedAt": "2026-12-16T03:53:29Z",
     "sourceUrl": "https://www.census.gov/popclock/data/population.php/world",
     "status": "live",
     "unit": "people",
-    "value": 8228531682
+    "value": 8228684557
   },
   "schema": "dom-authoritative-vitals-2026-v2",
   "seaLevel": {
     "endDecimalYear": 2025.1268,
-    "fetchedAt": "2026-12-15T08:28:57Z",
+    "fetchedAt": "2026-12-16T03:53:28Z",
     "interceptMm": -6467.114789789663,
     "method": "D.O.M. linear OLS diagnostic of per-timestamp mean across available NOAA altimeter columns",
     "naiveSlopeSEMmPerYear": 0.012869004047701837,
@@ -120,10 +120,10 @@
   },
   "seaLevelCurrent": {
     "current": true,
-    "fetchedAt": "2026-12-15T08:29:25Z",
-    "measurementMm": 115.1,
-    "observationLabel": "November 2026",
-    "observationPeriod": "2026-11",
+    "fetchedAt": "2026-12-16T03:53:31Z",
+    "measurementMm": 114.7,
+    "observationLabel": "December 2026",
+    "observationPeriod": "2026-12",
     "reference": "change in global mean sea level since 1993 satellite record",
     "source": "NASA Earth Indicator \u2014 Sea Level",
     "sourceUrl": "https://science.nasa.gov/earth/explore/earth-indicators/sea-leve/",
@@ -132,14 +132,17 @@
     "unit": "mm"
   },
   "temperature": {
+    "anomalyC": 1.72,
     "baseline": "1951-1980",
-    "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "fetchedAt": "2026-12-15T08:28:57Z",
+    "fetchedAt": "2026-12-16T03:53:28Z",
+    "month": 11,
+    "observationPeriod": "2026-11",
     "source": "NASA GISS GISTEMP v4",
     "sourceUrl": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
-    "status": "failed",
-    "unit": "degC anomaly"
+    "status": "live",
+    "unit": "degC anomaly",
+    "year": 2026
   },
   "transport": "server-side-authoritative-source-refresh",
-  "verifiedAsOf": "2026-12-15"
+  "verifiedAsOf": "2026-12-16"
 }
