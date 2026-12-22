@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T18:43:13Z",
+  "fetchedAt": "2026-12-22T23:35:17Z",
   "latestDataDateLabel": "Dec. 21, 2026",
   "locationSource": "https://coralreefwatch.noaa.gov/product/vs/CRW_RVS_Name_and_Marker_Location.xlsx",
   "networkType": "satellite-based 5 km Regional Virtual Stations",
@@ -478,8 +478,8 @@
       "observationDateLabel": "Dec. 21, 2026",
       "source": "NOAA Coral Reef Watch Regional Virtual Station",
       "sourceUrl": "https://coralreefwatch.noaa.gov/product/vs/data.php",
-      "stressLevel": "Bleaching Watch",
-      "stressRank": 1
+      "stressLevel": "Bleaching Warning",
+      "stressRank": 2
     },
     {
       "lat": 13.175,
@@ -1193,8 +1193,8 @@
       "observationDateLabel": "Dec. 21, 2026",
       "source": "NOAA Coral Reef Watch Regional Virtual Station",
       "sourceUrl": "https://coralreefwatch.noaa.gov/product/vs/data.php",
-      "stressLevel": "Bleaching Alert Level 1",
-      "stressRank": 3
+      "stressLevel": "Bleaching Watch",
+      "stressRank": 1
     },
     {
       "lat": 3.85,
@@ -1204,8 +1204,8 @@
       "observationDateLabel": "Dec. 21, 2026",
       "source": "NOAA Coral Reef Watch Regional Virtual Station",
       "sourceUrl": "https://coralreefwatch.noaa.gov/product/vs/data.php",
-      "stressLevel": "Bleaching Warning",
-      "stressRank": 2
+      "stressLevel": "Bleaching Watch",
+      "stressRank": 1
     },
     {
       "lat": 5.375,
