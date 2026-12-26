@@ -1,6 +1,6 @@
 {
   "currentYear": 2026,
-  "generatedAt": "2026-12-26T01:05:39Z",
+  "generatedAt": "2026-12-26T07:11:47Z",
   "historyCoverage": {
     "earliestRecordStartYear": 1781,
     "elementStationCounts": {
@@ -161,12 +161,9 @@
   "locationValidation": {
     "coordinateSystem": "source-published geographic latitude/longitude; rendered as WGS84-compatible map coordinates",
     "crossNetworkSupportRadiusM": 500,
-    "crossNetworkSupportedStations": 1802,
+    "crossNetworkSupportedStations": 0,
     "precisionClassCounts": {
-      "documented-coordinate-coarse": 15,
-      "documented-coordinate-high-precision": 39390,
-      "documented-coordinate-medium-precision": 17,
-      "documented-coordinate-very-coarse": 8
+      "documented-coordinate-high-precision": 38487
     },
     "precisionMethod": "half-cell diagonal derived from decimal-degree source precision using latitude-adjusted longitude scale",
     "rangeValidated": true
@@ -229,7 +226,8 @@
       "sourceUrl": "https://www.ncei.noaa.gov/access/homr/file/awos-stations.txt"
     },
     {
-      "count": 943,
+      "count": 0,
+      "error": "TimeoutError: The read operation timed out",
       "id": "asos",
       "scope": "current official station list",
       "sourceUrl": "https://www.ncei.noaa.gov/access/homr/file/asos-stations.txt"
@@ -242,7 +240,7 @@
       "sourceUrl": "https://www.ncei.noaa.gov/access/homr/file/ccd-stations.txt"
     }
   ],
-  "stationCount": 39430,
+  "stationCount": 38487,
   "tileCount": 270,
   "tileDegrees": 10,
   "tiles": [
@@ -372,7 +370,7 @@
       "path": "./data/weather-climate/tile_lat_+10_lon_+130.json"
     },
     {
-      "count": 18,
+      "count": 16,
       "id": "lat_+10_lon_+140",
       "path": "./data/weather-climate/tile_lat_+10_lon_+140.json"
     },
@@ -392,7 +390,7 @@
       "path": "./data/weather-climate/tile_lat_+10_lon_-030.json"
     },
     {
-      "count": 145,
+      "count": 141,
       "id": "lat_+10_lon_-070",
       "path": "./data/weather-climate/tile_lat_+10_lon_-070.json"
     },
@@ -417,7 +415,7 @@
       "path": "./data/weather-climate/tile_lat_+10_lon_-110.json"
     },
     {
-      "count": 59,
+      "count": 56,
       "id": "lat_+10_lon_-160",
       "path": "./data/weather-climate/tile_lat_+10_lon_-160.json"
     },
@@ -492,17 +490,17 @@
       "path": "./data/weather-climate/tile_lat_+20_lon_-080.json"
     },
     {
-      "count": 758,
+      "count": 725,
       "id": "lat_+20_lon_-090",
       "path": "./data/weather-climate/tile_lat_+20_lon_-090.json"
     },
     {
-      "count": 992,
+      "count": 964,
       "id": "lat_+20_lon_-100",
       "path": "./data/weather-climate/tile_lat_+20_lon_-100.json"
     },
     {
-      "count": 48,
+      "count": 47,
       "id": "lat_+20_lon_-110",
       "path": "./data/weather-climate/tile_lat_+20_lon_-110.json"
     },
@@ -512,7 +510,7 @@
       "path": "./data/weather-climate/tile_lat_+20_lon_-120.json"
     },
     {
-      "count": 141,
+      "count": 134,
       "id": "lat_+20_lon_-160",
       "path": "./data/weather-climate/tile_lat_+20_lon_-160.json"
     },
@@ -587,7 +585,7 @@
       "path": "./data/weather-climate/tile_lat_+30_lon_+120.json"
     },
     {
-      "count": 99,
+      "count": 98,
       "id": "lat_+30_lon_+130",
       "path": "./data/weather-climate/tile_lat_+30_lon_+130.json"
     },
@@ -612,32 +610,32 @@
       "path": "./data/weather-climate/tile_lat_+30_lon_-030.json"
     },
     {
-      "count": 1959,
+      "count": 1904,
       "id": "lat_+30_lon_-080",
       "path": "./data/weather-climate/tile_lat_+30_lon_-080.json"
     },
     {
-      "count": 4295,
+      "count": 4172,
       "id": "lat_+30_lon_-090",
       "path": "./data/weather-climate/tile_lat_+30_lon_-090.json"
     },
     {
-      "count": 4101,
+      "count": 3986,
       "id": "lat_+30_lon_-100",
       "path": "./data/weather-climate/tile_lat_+30_lon_-100.json"
     },
     {
-      "count": 2564,
+      "count": 2512,
       "id": "lat_+30_lon_-110",
       "path": "./data/weather-climate/tile_lat_+30_lon_-110.json"
     },
     {
-      "count": 1388,
+      "count": 1313,
       "id": "lat_+30_lon_-120",
       "path": "./data/weather-climate/tile_lat_+30_lon_-120.json"
     },
     {
-      "count": 504,
+      "count": 480,
       "id": "lat_+30_lon_-130",
       "path": "./data/weather-climate/tile_lat_+30_lon_-130.json"
     },
@@ -727,37 +725,37 @@
       "path": "./data/weather-climate/tile_lat_+40_lon_-060.json"
     },
     {
-      "count": 400,
+      "count": 391,
       "id": "lat_+40_lon_-070",
       "path": "./data/weather-climate/tile_lat_+40_lon_-070.json"
     },
     {
-      "count": 2821,
+      "count": 2722,
       "id": "lat_+40_lon_-080",
       "path": "./data/weather-climate/tile_lat_+40_lon_-080.json"
     },
     {
-      "count": 2948,
+      "count": 2872,
       "id": "lat_+40_lon_-090",
       "path": "./data/weather-climate/tile_lat_+40_lon_-090.json"
     },
     {
-      "count": 3831,
+      "count": 3773,
       "id": "lat_+40_lon_-100",
       "path": "./data/weather-climate/tile_lat_+40_lon_-100.json"
     },
     {
-      "count": 1742,
+      "count": 1694,
       "id": "lat_+40_lon_-110",
       "path": "./data/weather-climate/tile_lat_+40_lon_-110.json"
     },
     {
-      "count": 1195,
+      "count": 1149,
       "id": "lat_+40_lon_-120",
       "path": "./data/weather-climate/tile_lat_+40_lon_-120.json"
     },
     {
-      "count": 1500,
+      "count": 1459,
       "id": "lat_+40_lon_-130",
       "path": "./data/weather-climate/tile_lat_+40_lon_-130.json"
     },
@@ -892,7 +890,7 @@
       "path": "./data/weather-climate/tile_lat_+50_lon_-130.json"
     },
     {
-      "count": 72,
+      "count": 65,
       "id": "lat_+50_lon_-140",
       "path": "./data/weather-climate/tile_lat_+50_lon_-140.json"
     },
@@ -902,17 +900,17 @@
       "path": "./data/weather-climate/tile_lat_+50_lon_-150.json"
     },
     {
-      "count": 24,
+      "count": 19,
       "id": "lat_+50_lon_-160",
       "path": "./data/weather-climate/tile_lat_+50_lon_-160.json"
     },
     {
-      "count": 9,
+      "count": 7,
       "id": "lat_+50_lon_-170",
       "path": "./data/weather-climate/tile_lat_+50_lon_-170.json"
     },
     {
-      "count": 6,
+      "count": 5,
       "id": "lat_+50_lon_-180",
       "path": "./data/weather-climate/tile_lat_+50_lon_-180.json"
     },
@@ -1047,17 +1045,17 @@
       "path": "./data/weather-climate/tile_lat_+60_lon_-140.json"
     },
     {
-      "count": 130,
+      "count": 118,
       "id": "lat_+60_lon_-150",
       "path": "./data/weather-climate/tile_lat_+60_lon_-150.json"
     },
     {
-      "count": 45,
+      "count": 38,
       "id": "lat_+60_lon_-160",
       "path": "./data/weather-climate/tile_lat_+60_lon_-160.json"
     },
     {
-      "count": 34,
+      "count": 29,
       "id": "lat_+60_lon_-170",
       "path": "./data/weather-climate/tile_lat_+60_lon_-170.json"
     },
@@ -1142,17 +1140,17 @@
       "path": "./data/weather-climate/tile_lat_+70_lon_-130.json"
     },
     {
-      "count": 6,
+      "count": 5,
       "id": "lat_+70_lon_-150",
       "path": "./data/weather-climate/tile_lat_+70_lon_-150.json"
     },
     {
-      "count": 7,
+      "count": 5,
       "id": "lat_+70_lon_-160",
       "path": "./data/weather-climate/tile_lat_+70_lon_-160.json"
     },
     {
-      "count": 2,
+      "count": 1,
       "id": "lat_+70_lon_-170",
       "path": "./data/weather-climate/tile_lat_+70_lon_-170.json"
     },
