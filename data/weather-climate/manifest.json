@@ -1,6 +1,6 @@
 {
   "currentYear": 2026,
-  "generatedAt": "2026-12-28T03:02:51Z",
+  "generatedAt": "2026-12-28T10:58:41Z",
   "historyCoverage": {
     "earliestRecordStartYear": 1781,
     "elementStationCounts": {
@@ -185,7 +185,7 @@
     },
     {
       "count": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "error": "TimeoutError: The read operation timed out",
       "id": "coop",
       "scope": "current official station list",
       "sourceUrl": "https://www.ncei.noaa.gov/access/homr/file/coop-stations.txt"
